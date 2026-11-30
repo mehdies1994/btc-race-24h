@@ -1,6 +1,10 @@
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/mehdies1994/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/mehdies1994/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 # BTC 24h race bot — expanding-mean reversion
 
-Entry for `btc-race-24h-20261130-0200` (make.fun): race a BTC trading bot
+Entry for the [BTC 24h race](https://make.fun/bounty/btc-race-24h-20261130-0200) on make.fun: race a BTC trading bot
 live for 24 hours. Free entry, $100 pot, $20 for first place.
 
 ## How it works
